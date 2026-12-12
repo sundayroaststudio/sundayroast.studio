@@ -17,5 +17,4 @@ Static HTML. No build step, no dependencies. Each page carries its own styles, a
 - `sitemap.xml` and `robots.txt` assume the domain `https://sundayroast.studio` (no www). Edit them if the domain differs.
 - The favicon is `favicon.svg`: the /sr mark in ink, switching to cream in dark mode. `favicon.ico`, `favicon.png` and `apple-touch-icon.png` are fallbacks with the mark on the site's grey (#f3f3f3). Source files live in `_tools/source`.
 - `404.html` uses root-relative paths (`/`), so it assumes a custom domain at the site root; on a project URL (`username.github.io/repo/`) its styling and links will break.
-- Old Wix URLs are forwarded by small stub pages (see `REDIRECTS` in `_tools/convert.py`). Currently: /services/marketing-roadmap to /services/marketing-strategy/, /services/vision-workshop to /services/brand-foundations/, /services/sales-systems to /services/sales-strategy/, /copy-of-home to the homepage and /projects to /case-studies/. They are left out of the sitemap. Add an entry to `REDIRECTS` for any other old address.
-- Canela Condensed is a commercial font: check your licence covers web use before publishing the files in a public repo.
+- The old Wix address stubs (copy-of-home, projects, marketing-roadmap, sales-systems, vision-workshop) were deleted on 12 Dec 2026. Those addresses now show the 404 page.
